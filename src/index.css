@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  
+  --color-primary: #D4AF37;
+  --color-accent: #D4AF37;
+  --color-success: #22C55E;
+}
+
+/* Base resets & typography with Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700;800&display=swap');
+
+body {
+  background-color: #050505 !important;
+  color: #FFFFFF !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* Elegant Dark design overrides */
+
+/* 1. Backgrounds & Surfaces mapped precisely to theme's layout spacing and colors */
+.bg-\[\#131313\], 
+.bg-\[\#131212\],
+.bg-\[\#050505\],
+.bg-background {
+  background-color: #050505 !important;
+}
+
+/* Cards & navigation layout match --surface: #121214 */
+.bg-\[\#1c1b1b\],
+.bg-surface {
+  background-color: #121214 !important;
+}
+
+/* Floating bars / Secondary options match --surface-light: #1A1A1D */
+.bg-\[\#1a1a1c\],
+.bg-\[\#171616\],
+.bg-\[\#2a2a2d\],
+.bg-\[\#201f1f\],
+.bg-surface-light {
+  background-color: #1A1A1D !important;
+}
+
+.bg-\[\#2a2a2d\]\/40 {
+  background-color: rgba(26, 26, 29, 0.4) !important;
+}
+
+.bg-\[\#0b0b0b\] {
+  background-color: #020202 !important;
+}
+
+/* 2. Accent Gold (#D4AF37) */
+.text-primary,
+.text-\[\#f2ca50\],
+.text-accent {
+  color: #D4AF37 !important;
+}
+
+.text-\[\#ffe088\] {
+  color: #E6C864 !important;
+}
+
+.bg-primary {
+  background-color: #D4AF37 !important;
+  color: #050505 !important;
+}
+
+.hover\:bg-\[\#d4af37\]:hover {
+  background-color: #B2912B !important;
+}
+
+/* 3. Border overrides mapping to standard --border: #2D2D30 */
+.border-outline-variant\/10,
+.border-outline-variant\/15,
+.border-outline-variant\/20,
+.border-outline-variant\/30,
+.border-outline-variant\/35,
+.border-white\/5,
+.border-border {
+  border-color: #2D2D30 !important;
+}
+
+.border-primary\/45 {
+  border-color: rgba(212, 175, 55, 0.45) !important;
+}
+
+.border-primary\/20 {
+  border-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+.border-\[\#ffe088\]\/20 {
+  border-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+/* 4. Text secondary color optimizations --text-secondary: #9CA3AF */
+.text-on-surface-variant {
+  color: #9CA3AF !important;
+}
+
+.text-on-surface-variant\/80 {
+  color: rgba(156, 163, 175, 0.8) !important;
+}
+
+.text-on-surface-variant\/70 {
+  color: rgba(156, 163, 175, 0.7) !important;
+}
+
+.text-on-surface-variant\/50 {
+  color: rgba(156, 163, 175, 0.5) !important;
+}
+
+.text-on-surface-variant\/40 {
+  color: rgba(156, 163, 175, 0.4) !important;
+}
+
+/* Luxury alignment settings */
+.section-header h2, .font-display {
+  font-family: 'Space Grotesk', 'Inter', sans-serif !important;
+}
+
+/* Replace warm yellow gradients with elegant dark surfaces to preserve contrast */
+.bg-gradient-to-br.from-\[\#1c1a16\].to-\[\#2b2518\] {
+  background: linear-gradient(135deg, #121214 0%, #1A1A1D 100%) !important;
+  border: 1px solid #2D2D30 !important;
+}
+
+input, select, textarea {
+  transition: all 0.2s ease-in-out;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #D4AF37 !important;
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.2) !important;
+}
+
+/* Custom Scrollbar for sleek experience */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D2D30;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}

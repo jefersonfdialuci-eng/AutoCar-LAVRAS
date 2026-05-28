@@ -1,0 +1,6 @@
+{
+  "name": "Premium Motors",
+  "description": "Showroom e Portal de Vendas de Veículos Importados e Premium com Painel Admin Integrado",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
